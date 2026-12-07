@@ -31,6 +31,7 @@ Use this routing table to assign the primary skill (and any secondary skill for 
 
 | User Requirement / Use Case | Assigned Skill | File Path |
 | --- | --- | --- |
+| React & Next.js performance optimization (waterfalls, bundle size, RSC/SSR, re-renders) (`vercel-labs/agent-skills`) | `vercel-react-best-practices` | `vercel-react-best-practices/SKILL.md` |
 | Behavioral coding discipline: surgical diffs, simplicity first & goal-driven verification (`multica-ai/andrej-karpathy-skills`) | `karpathy-coding-guidelines` | `karpathy-coding-guidelines/SKILL.md` |
 | Postgres schema, indexing, EXPLAIN tuning, RLS security, Auth SSR & Supabase CLI/MCP (`supabase/agent-skills`) | `supabase-postgres-expert` | `supabase-postgres-expert/SKILL.md` |
 | AST-based structural code search, lint rules & safe multi-file rewrites (`ast-grep/agent-skill`) | `ast-grep-structural-search` | `ast-grep-structural-search/SKILL.md` |
