@@ -2,22 +2,22 @@
 
 # Batman Rises
 
-**35 modular Claude Code skills, a Central Skill Router, and a Master skill that picks and chains them, with tested local scripts.**
+**36 modular Claude Code skills, a Central Skill Router, and a Master skill that picks and chains them, with tested local scripts.**
 
 Start with [`batman-master`](./batman-master/SKILL.md) for multi-skill workflows. Verify the library with `python3 tests/test_skills.py`.
 
 - [Quick Install](#quick-install)
 - [Multi-Skill Chains to Try](#multi-skill-chains-to-try)
-- [Full Skill Catalog (35 Skills)](#full-skill-catalog-35-skills)
+- [Full Skill Catalog (36 Skills)](#full-skill-catalog-36-skills)
 - [Contributing](./CONTRIBUTING.md) · [MIT License](./LICENSE)
 
 ## Why Batman Rises?
 
-Most AI skill packs dump everything into your context window or leave you hunting for the right slash command. **Batman Rises** pairs **35 specialized, real-world skills** with a **Central Skill Router (`skill-router`)** that:
+Most AI skill packs dump everything into your context window or leave you hunting for the right slash command. **Batman Rises** pairs **36 specialized, real-world skills** with a **Central Skill Router (`skill-router`)** that:
 
 1. **Discovers** every skill in your directory dynamically (including new ones you add later).
-2. **Routes** your prompt to the exact skill needed without loading all 35 files into context.
-3. **Chains** multiple skills together end-to-end (for example, 35-day social research into a code-generated short film, or podcast clipping into a multi-channel content pipeline).
+2. **Routes** your prompt to the exact skill needed without loading all 36 files into context.
+3. **Chains** multiple skills together end-to-end (for example, 36-day social research into a code-generated short film, or podcast clipping into a multi-channel content pipeline).
 
 ## How the Central Router Works
 
@@ -53,12 +53,13 @@ Copy and paste these directly into Claude Code once installed:
 - **Binary to Clean-Room Feature**: *"Inspect `app.asar` with `rea-reverse-engineer` to trace how offline search works, and explain the exact control flow with evidence."*
 - **Old Tablet to Smart Wall Display**: *"Use `ambient-home-display` to build a zero-scroll dark-mode kiosk dashboard with clock, weather, and auto night dimming."*
 
-## Full Skill Catalog (35 Skills)
+## Full Skill Catalog (36 Skills)
 
 ### 1. Engineering, Reverse Engineering & Web Extraction
 
 | Skill | What It Does | Reference / Tooling |
 | --- | --- | --- |
+| [`mcp-server-builder`](./mcp-server-builder/SKILL.md) | Design, build, test & evaluate MCP servers in TypeScript (MCP SDK) or Python (FastMCP) | [`anthropics/skills`](https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md) |
 | [`vercel-react-best-practices`](./vercel-react-best-practices/SKILL.md) | 70 React & Next.js performance rules across 8 categories (waterfalls, bundle size, RSC, re-renders) | [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) |
 | [`karpathy-coding-guidelines`](./karpathy-coding-guidelines/SKILL.md) | Behavioral coding guardrails: think before coding, simplicity first, surgical diffs & goal-driven checks | [`multica-ai/andrej-karpathy-skills`](https://github.com/multica-ai/andrej-karpathy-skills) |
 | [`supabase-postgres-expert`](./supabase-postgres-expert/SKILL.md) | Postgres schema design, indexing, EXPLAIN tuning, RLS security, Auth SSR & Supabase CLI/MCP | [`supabase/agent-skills`](https://github.com/supabase/agent-skills) |
